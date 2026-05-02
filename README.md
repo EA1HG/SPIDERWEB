@@ -1,6 +1,8 @@
 <img  align="center"  src="static/images/icons/icon-72x72.png"/> SPIDERWEB
 ===
 
+![Background](static/images/background.webp)
+
 ### Ham radio cluster web viewer for DxSpider
 [![GPLv3 license](https://img.shields.io/badge/License-GPLv3-blue.svg)](http://perso.crans.org/besson/LICENSE.html)
 [![Linux](https://svgshare.com/i/Zhy.svg)](https://svgshare.com/i/Zhy.svg)
